@@ -1,0 +1,26 @@
+:root {
+  --bg-dark: #afafaf;
+  --bg-mid: #414141;
+  --teal: #0ea5a4;
+  --accent: #ffb703;
+  --card-glass: rgba(255, 255, 255, 0.04);
+  --text: #e6eef2;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, "Segoe UI", Roboto, system-ui, -apple-system,
+    "Helvetica Neue", Arial;
+  /* background:
+    linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-mid) 50%),
+    radial-gradient(circle at 10% 15%, rgba(14,165,164,0.06) 0%, transparent 25%),
+    repeating-radial-gradient(circle at 85% 80%, rgba(255,183,3,0.02) 0 3px, transparent 8px); */
+  background-color: #414141;
+  background-blend-mode: overlay, screen;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
